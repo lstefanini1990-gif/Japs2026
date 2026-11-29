@@ -16,3 +16,6 @@ DATA: The itinerary uses earlier conversation plans; suggested times and unverif
 
 VERSION 2 — Planner snapshot revision 154
 The public seed now includes all itinerary days, activities, restaurants, transport, shopping and reservation records, with accommodation identifiers and booking costs omitted. It is a point-in-time copy, not a live connection. Existing local v1 data is retained under its old storage key; the v2 app carries forward activity photos and completion flags, shopping completion, local-only records, daily notes and expenses. Prior edits to existing seed records are available in the pre-upgrade backup. Export it from More before changing devices. Public GitHub Pages must never contain private booking identifiers or personal documents.
+
+VERSION 2.1 — Refresh itinerary
+Tap Refresh itinerary on the main itinerary or More while online. The app reads the latest published index.html seed and merges against the last downloaded baseline by record ID and field. Local-only records, notes, photos, checklist state, expenses and edits stay local; conflicting simultaneous edits retain the phone version and are reported. Untouched deleted published records are removed. The public seed must be republished after private planner changes; refresh is one-way and does not upload local phone edits. No authentication tokens are embedded.
