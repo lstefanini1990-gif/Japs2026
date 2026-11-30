@@ -63,7 +63,7 @@ function pagoda(c,d,b){let o=rect(34,8,3,14,c);for(let i=0;i<5;i++){const y=22+i
 function house(c,d,b){return rect(4,25,78,59,b)+path("M0 28L43 0L87 28Z",c)+rect(12,37,62,9,d)+rect(16,51,18,25,c)+rect(48,51,24,25,d)+line(60,51,60,76,b)+rect(0,80,86,5,c);}
 function sceneKey(a){const t=(a?.title||"").toLowerCase()+" "+(a?.location||"").toLowerCase();
  if(/airport|flight|narita/.test(t))return "airport";if(/shinkansen|train to|return to kyoto/.test(t))return "train";
- if(/sumo/.test(t))return "sumo";if(/soba|ramen|hōtō|hoto|noodle/.test(t))return "noodles";if(/mochi|hanbei|gyoza/.test(t))return "dumplings";if(/dinner|lunch|sankaku|tonkatsu|noda|yakiniku|sake/.test(t))return "meal";
+ if(/\bsumo\b/.test(t))return "sumo";if(/soba|ramen|hōtō|hoto|noodle/.test(t))return "noodles";if(/mochi|hanbei|gyoza/.test(t))return "dumplings";if(/dinner|lunch|sankaku|tonkatsu|noda|yakiniku|sake/.test(t))return "meal";
  if(/sekaido|woodblock|knife|gouache|aoi art|seiyudo|craft shopping/.test(t))return "craft";
  if(/radio kaikan|gundam|gunpla|tamashii|akihabara/.test(t))return "arcade";
  if(/shibuya crossing|kabukich|godzilla|golden gai|dogenzaka/.test(t))return "night";
