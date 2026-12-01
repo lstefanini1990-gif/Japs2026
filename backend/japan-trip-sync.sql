@@ -24,7 +24,10 @@ drop policy if exists trip_read on public.japan_trip_state;
 create policy trip_read on public.japan_trip_state for select to authenticated using(exists(select 1 from public.japan_trip_members m where m.trip_id=japan_trip_state.trip_id and m.user_id=(select auth.uid())));
 drop policy if exists trip_version_read on public.japan_trip_versions;
 create policy trip_version_read on public.japan_trip_versions for select to authenticated using(exists(select 1 from public.japan_trip_members m where m.trip_id=japan_trip_versions.trip_id and m.user_id=(select auth.uid())));
-create or replace function public.japan_trip_commit(p_trip uuid,p_expected bigint,p_payload jsonb)
+create schema if not exists japan_sync_private;
+revoke all on schema japan_sync_private from public,anon,authenticated;
+grant usage on schema japan_sync_private to authenticated;
+create or replace function japan_sync_private.japan_trip_commit(p_trip uuid,p_expected bigint,p_payload jsonb)
 returns bigint language plpgsql security definer set search_path='' as $$
 declare v_user uuid:=auth.uid(); v_revision bigint; v_new bigint;
 begin
@@ -64,6 +67,9 @@ begin
  return v_new;
 end;
 $$;
+revoke all on function japan_sync_private.japan_trip_commit(uuid,bigint,jsonb) from public,anon,authenticated;
+grant execute on function japan_sync_private.japan_trip_commit(uuid,bigint,jsonb) to authenticated;
+create or replace function public.japan_trip_commit(p_trip uuid,p_expected bigint,p_payload jsonb) returns bigint language sql security invoker set search_path='' as $ select japan_sync_private.japan_trip_commit(p_trip,p_expected,p_payload) $;
 revoke all on function public.japan_trip_commit(uuid,bigint,jsonb) from public,anon,authenticated;
 grant execute on function public.japan_trip_commit(uuid,bigint,jsonb) to authenticated;
 commit;
