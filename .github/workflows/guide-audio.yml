@@ -1,0 +1,27 @@
+name: Build guide audio
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/guide-audio.yml'
+      - 'scripts/build-guide-audio.py'
+permissions:
+  contents: write
+concurrency:
+  group: guide-audio
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng ffmpeg
+      - run: python3 scripts/build-guide-audio.py
+      - name: Commit only generated public audio assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add guide-audio/
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Generate offline cultural guide MP3 files"
+          git push origin HEAD:main
