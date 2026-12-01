@@ -973,7 +973,7 @@ function installUI38(){
  const oldSection=renderSection;renderSection=function(section){oldSection(section);navStyle();};
  const observer=new MutationObserver(()=>{if(tab==="dashboard")dashboard();});observer.observe(app,{childList:true});
  const syncObs=new MutationObserver(()=>{const b=app.querySelector(".u38-syncbar");if(!b)return;const t=b.querySelector("[data-sync35-status]")?.textContent||"";b.classList.toggle("u38-online",/Automatic sync on|Up to date/i.test(t));b.classList.toggle("u38-alert",/conflict|denied|expired|failed/i.test(t));});syncObs.observe(app,{childList:true,subtree:true,characterData:true});
- document.addEventListener("toggle",e=>{const el=e.target;if(el.matches?.(".u38-activity-more")&&el.dataset.u38Id){try{const key="japan-ui38-open-"+el.dataset.u38Id;sessionStorage.setItem(key,el.open?"1":"0");}catch{}}},true);
+ document.addEventListener("toggle",e=>{const el=e.target;if(compact&&el.matches?.(".u38-activity-more")&&el.dataset.u38Id){try{const key="japan-ui38-open-"+el.dataset.u38Id;sessionStorage.setItem(key,el.open?"1":"0");}catch{}}},true);
  window.ui38ActivityOpen=id=>{if(!compact)return"open";try{return sessionStorage.getItem("japan-ui38-open-"+id)==="1"?"open":"";}catch{return"";}};
 }
 installUI38();
