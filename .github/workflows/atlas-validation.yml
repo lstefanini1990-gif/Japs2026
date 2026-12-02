@@ -1,0 +1,42 @@
+name: Atlas development validation
+on:
+  push:
+    branches: [travel-companion-v5-consolidation]
+    paths: ['travel/atlas/**', '.github/workflows/atlas-validation.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  atlas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Fixture tests
+        working-directory: travel/atlas
+        run: python3 -m unittest -v test_atlas
+      - name: Download GeoNames source files
+        run: |
+          mkdir -p atlas-build/dumps
+          for file in countryInfo.txt admin1CodesASCII.txt cities15000.zip; do
+            curl --fail --location --retry 2 --max-time 120 "https://download.geonames.org/export/dump/$file" --output "atlas-build/dumps/$file"
+          done
+      - name: Generate worldwide atlas and review report
+        run: |
+          python3 travel/atlas/build_atlas.py --source atlas-build/dumps --output atlas-build/generated.json
+      - name: Fetch sample ADM1 geometry
+        if: ${{ !cancelled() && hashFiles('atlas-build/generated.json') != '' }}
+        run: python3 travel/atlas/boundaries.py atlas-build/generated.json atlas-build/boundaries --country JPN --country ITA --country USA
+      - name: Export validated database seed
+        if: ${{ !cancelled() && hashFiles('atlas-build/generated.json') != '' }}
+        run: python3 travel/atlas/seed_sql.py atlas-build/generated.json atlas-build/seed.sql
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        if: always()
+        with:
+          name: atlas-preview
+          path: |
+            atlas-build/generated.json
+            atlas-build/boundaries/
+            atlas-build/seed.sql
+          if-no-files-found: warn
+          retention-days: 7
