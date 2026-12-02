@@ -169,11 +169,19 @@ def tab(page,name):
 def button(page,action,rid):
     return page.locator(f'button[data-action="{action}"][data-id="{rid}"]')
 
+def layout(page):
+    return page.evaluate("""() => [...document.querySelectorAll('#root .section,#root .card,#root .listrow,#root .costline,#root .tc-nav,#root .hero,#root .tc-budgethero')].map(e=>{
+        const r=e.getBoundingClientRect(),s=getComputedStyle(e);
+        return [e.tagName,e.className,Math.round(r.x*10),Math.round((r.y+scrollY)*10),
+                Math.round(r.width*10),Math.round(r.height*10),s.fontSize,s.backgroundColor,s.color];
+    })""")
+
 def measured(browser, html, candidate):
     backend=Backend()
     context,page=setup(browser,backend,html)
     tab(page,"shopping")
     expect(button(page,"shop-toggle","r-000")).to_be_visible()
+    layouts={"shopping":layout(page)}
     if candidate:
         page.evaluate("""() => {travelRenderDiagnostics.reset();window.savedRow=document.querySelector('[data-opt-key="shop:r-023"]');
            window.savedNav=document.querySelector('nav.tc-nav');}""")
@@ -208,6 +216,7 @@ def measured(browser, html, candidate):
     tab(page,"days")
     button(page,"dayopen","2026-01-01").click()
     expect(button(page,"editrecord","r-101")).to_be_visible()
+    layouts["itinerary"]=layout(page)
     start_day=page.evaluate("rootWrites")
     button(page,"editrecord","r-101").click()
     page.locator('#form input[name="title"]').fill("Gallery")
@@ -217,6 +226,7 @@ def measured(browser, html, candidate):
     # Financial mutation with expanded breakdown.
     tab(page,"budget")
     expect(button(page,"editcost","c-001")).to_be_visible()
+    layouts["budget"]=layout(page)
     page.locator("details.card summary").first.click()
     start_cost=page.evaluate("rootWrites")
     button(page,"editcost","c-001").click()
@@ -233,6 +243,7 @@ def measured(browser, html, candidate):
         metrics={}
     result={"shopping":shopping_writes,"itinerary":day_writes,"finance":cost_writes,
             "full":shopping_writes+day_writes+cost_writes,"diagnostics":metrics}
+    result["layout"]=layouts
     context.close()
     return result
 
@@ -301,8 +312,9 @@ def main():
         b=measured(browser,CANDIDATE,True)
         offline=offline_regression(browser)
         browser.close()
+    assert a.pop("layout")==b.pop("layout"), "Visible component layout or style changed"
     reduction=100*(1-b["full"]/a["full"])
-    print(json.dumps({"baseline":a,"candidate":b,"reductionPercent":reduction,"offline":offline},indent=2))
+    print(json.dumps({"baseline":a,"candidate":b,"reductionPercent":reduction,"offline":offline,"layoutParity":True},indent=2))
     assert a["full"]>0 and reduction>=80, "Full render reduction below acceptance target"
 
 if __name__=="__main__":
