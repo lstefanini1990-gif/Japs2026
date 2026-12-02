@@ -120,7 +120,7 @@ def setup(browser, backend, html):
                                   has_touch=True,service_workers="block")
     context.route("**/*", lambda route: backend.route(route, html))
     page = context.new_page()
-    page.add_init_script("""() => {
+    page.add_init_script("""(() => {
       sessionStorage.setItem('travel-v4-auth-session', JSON.stringify({
         access_token:'synthetic',refresh_token:'synthetic',expires_at:Math.floor(Date.now()/1000)+3600,
         user:{id:'11111111-1111-4111-8111-111111111111',email:'fixture@example.invalid'}}));
@@ -136,7 +136,7 @@ def setup(browser, backend, html):
       };
       window.emitSync=()=>fakeSockets.filter(s=>s.readyState===1&&s.topic).forEach(s=>s.onmessage?.({
         data:JSON.stringify({event:'postgres_changes',topic:s.topic})}));
-    }""")
+    })()""")
     page.goto(URL)
     expect(page.locator("button[data-action=open]").first).to_be_visible(timeout=15000)
     page.wait_for_timeout(450)
