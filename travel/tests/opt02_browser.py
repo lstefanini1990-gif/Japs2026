@@ -265,6 +265,7 @@ def offline_regression(browser):
     b.evaluate("emitSync()")
     expect(button(b,"shop-toggle","r-000")).to_have_text("Mark not purchased",timeout=15000)
     # A same-sequence notification must not reconstruct the interface.
+    expect(a.locator("#liveSyncStatus")).to_have_text("Live sync connected",timeout=30000)
     before=a.evaluate("travelRenderDiagnostics.snapshot().skippedSyncChecks")
     a.evaluate("emitSync()")
     a.wait_for_function("(n)=>travelRenderDiagnostics.snapshot().skippedSyncChecks>n",arg=before,timeout=15000)
