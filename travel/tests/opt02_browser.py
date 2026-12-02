@@ -80,6 +80,24 @@ class Backend:
             return send([] if req.post_data_json["p_action"] == "inbox" else {"members": [], "invitations": []})
         if table == "rpc/travel_v4_checkpoint":
             return send({})
+        if table == "rpc/travel_v4_apply_offline":
+            op=req.post_data_json
+            rows={"travel_v4_records":self.records,"travel_v4_costs":self.costs,
+                  "travel_v4_scenarios":self.scenarios}[op["p_table"]]
+            row=next((x for x in rows if x["id"]==op["p_record"]),None)
+            if op["p_kind"]!="create" and (row is None or str(row["revision"])!=str(op["p_revision"])):
+                return send({"message":"REVISION_CONFLICT"},409)
+            if op["p_kind"]=="delete":
+                rows.remove(row)
+                self.seq+=1
+                return send({"applied":True})
+            if op["p_kind"]=="create":
+                row=dict(id=op["p_record"],trip_id=op["p_trip"],revision=1,updated_at=STAMP,**op["p_body"])
+                rows.append(row)
+                self.seq+=1
+            else:
+                self.change(row,op["p_body"])
+            return send({"applied":True,"record":row})
         rows = {"travel_v4_trips": [self.trip], "travel_v4_records": self.records,
                 "travel_v4_costs": self.costs, "travel_v4_scenarios": self.scenarios}.get(table)
         if rows is None:
@@ -218,14 +236,72 @@ def measured(browser, html, candidate):
     context.close()
     return result
 
+def offline_regression(browser):
+    backend=Backend()
+    ca,a=setup(browser,backend,CANDIDATE)
+    cb,b=setup(browser,backend,CANDIDATE)
+    tab(a,"shopping")
+    tab(b,"shopping")
+    a.get_by_role("button",name="Set up PIN",exact=True).first.click()
+    expect(a.locator("#dialog")).to_be_visible()
+    a.locator('#form input[name="pin"]').fill("583917")
+    a.locator('#form input[name="confirmPin"]').fill("583917")
+    a.locator('#form button[type="submit"]').click()
+    expect(a.locator("#dialog")).not_to_be_visible(timeout=15000)
+    assert a.evaluate("!!localStorage.getItem('travel-v41-pin-vault')")
+    a.evaluate("travelRenderDiagnostics.reset()")
+    b.evaluate("travelRenderDiagnostics.reset()")
+    ca.set_offline(True)
+    expect(a.locator("#liveSyncStatus")).to_have_text("Offline")
+    button(a,"shop-toggle","r-000").click()
+    expect(button(a,"shop-toggle","r-000")).to_have_text("Mark not purchased")
+    assert not backend.records[0]["details"]["purchased"]
+    expect(button(b,"shop-toggle","r-000")).to_have_text("Mark purchased")
+    button(b,"shop-toggle","r-001").click()
+    expect(button(b,"shop-toggle","r-001")).to_have_text("Mark not purchased")
+    ca.set_offline(False)
+    expect(button(a,"shop-toggle","r-001")).to_have_text("Mark not purchased",timeout=20000)
+    assert backend.records[0]["details"]["purchased"]
+    b.evaluate("emitSync()")
+    expect(button(b,"shop-toggle","r-000")).to_have_text("Mark not purchased",timeout=15000)
+    # A same-sequence notification must not reconstruct the interface.
+    before=a.evaluate("travelRenderDiagnostics.snapshot().skippedSyncChecks")
+    a.evaluate("emitSync()")
+    a.wait_for_function("(n)=>travelRenderDiagnostics.snapshot().skippedSyncChecks>n",arg=before,timeout=15000)
+    # Conflicting offline edits are preserved for review, not silently applied.
+    ca.set_offline(True)
+    expect(a.locator("#liveSyncStatus")).to_have_text("Offline")
+    button(a,"shop-toggle","r-002").click()
+    expect(button(a,"shop-toggle","r-002")).to_have_text("Mark not purchased")
+    button(b,"editrecord","r-002").click()
+    b.locator('#form input[name="title"]').fill("Remote item")
+    b.locator('#form button[type="submit"]').click()
+    expect(b.get_by_text("Remote item",exact=True)).to_be_visible()
+    ca.set_offline(False)
+    expect(a.get_by_text("Conflict: review before continuing",exact=True)).to_be_visible(timeout=20000)
+    expect(a.get_by_text("Remote item",exact=True)).to_be_visible()
+    assert not backend.records[2]["details"]["purchased"]
+    assert backend.records[2]["title"]=="Remote item"
+    expect(button(a,"shop-toggle","r-002")).to_have_text("Mark purchased")
+    am=a.evaluate("travelRenderDiagnostics.snapshot()")
+    bm=b.evaluate("travelRenderDiagnostics.snapshot()")
+    assert am["eligibleFullRenders"]==bm["eligibleFullRenders"]==0
+    assert am["fallbackRenders"]==bm["fallbackRenders"]==0
+    ca.close()
+    cb.close()
+    return {"offline_local_overlay":True,"reconnect_two_clients":True,
+            "offline_revision_conflict":True,"unchanged_sync_skipped":True,
+            "unnecessary_full_renders":0,"fallbacks":0}
+
 def main():
     with sync_playwright() as p:
         browser=p.chromium.launch(headless=True)
         a=measured(browser,BASE_HTML,False)
         b=measured(browser,CANDIDATE,True)
+        offline=offline_regression(browser)
         browser.close()
     reduction=100*(1-b["full"]/a["full"])
-    print(json.dumps({"baseline":a,"candidate":b,"reductionPercent":reduction},indent=2))
+    print(json.dumps({"baseline":a,"candidate":b,"reductionPercent":reduction,"offline":offline},indent=2))
     assert a["full"]>0 and reduction>=80, "Full render reduction below acceptance target"
 
 if __name__=="__main__":
