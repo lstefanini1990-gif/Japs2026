@@ -1,0 +1,2338 @@
+{
+  "version": "5.1.0",
+  "coverage": "Initial curated seed; not exhaustive worldwide. City selection is editorial, not population ranking. Subdivision codes require source validation before release.",
+  "subdivisions": [
+    {
+      "id": "region:IT-65",
+      "country": "IT",
+      "name": "Abruzzo",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-77",
+      "country": "IT",
+      "name": "Basilicata",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-78",
+      "country": "IT",
+      "name": "Calabria",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-72",
+      "country": "IT",
+      "name": "Campania",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-45",
+      "country": "IT",
+      "name": "Emilia-Romagna",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-36",
+      "country": "IT",
+      "name": "Friuli-Venezia Giulia",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-62",
+      "country": "IT",
+      "name": "Lazio",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-42",
+      "country": "IT",
+      "name": "Liguria",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-25",
+      "country": "IT",
+      "name": "Lombardy",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-57",
+      "country": "IT",
+      "name": "Marche",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-67",
+      "country": "IT",
+      "name": "Molise",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-21",
+      "country": "IT",
+      "name": "Piedmont",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-75",
+      "country": "IT",
+      "name": "Apulia",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-88",
+      "country": "IT",
+      "name": "Sardinia",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-82",
+      "country": "IT",
+      "name": "Sicily",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-52",
+      "country": "IT",
+      "name": "Tuscany",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-32",
+      "country": "IT",
+      "name": "Trentino-Alto Adige",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-55",
+      "country": "IT",
+      "name": "Umbria",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-23",
+      "country": "IT",
+      "name": "Aosta Valley",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:IT-34",
+      "country": "IT",
+      "name": "Veneto",
+      "parent": "country:IT"
+    },
+    {
+      "id": "region:US-AL",
+      "country": "US",
+      "name": "Alabama",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-AK",
+      "country": "US",
+      "name": "Alaska",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-AZ",
+      "country": "US",
+      "name": "Arizona",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-AR",
+      "country": "US",
+      "name": "Arkansas",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-CA",
+      "country": "US",
+      "name": "California",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-CO",
+      "country": "US",
+      "name": "Colorado",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-CT",
+      "country": "US",
+      "name": "Connecticut",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-DE",
+      "country": "US",
+      "name": "Delaware",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-DC",
+      "country": "US",
+      "name": "District of Columbia",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-FL",
+      "country": "US",
+      "name": "Florida",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-GA",
+      "country": "US",
+      "name": "Georgia",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-HI",
+      "country": "US",
+      "name": "Hawaii",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-ID",
+      "country": "US",
+      "name": "Idaho",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-IL",
+      "country": "US",
+      "name": "Illinois",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-IN",
+      "country": "US",
+      "name": "Indiana",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-IA",
+      "country": "US",
+      "name": "Iowa",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-KS",
+      "country": "US",
+      "name": "Kansas",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-KY",
+      "country": "US",
+      "name": "Kentucky",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-LA",
+      "country": "US",
+      "name": "Louisiana",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-ME",
+      "country": "US",
+      "name": "Maine",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MD",
+      "country": "US",
+      "name": "Maryland",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MA",
+      "country": "US",
+      "name": "Massachusetts",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MI",
+      "country": "US",
+      "name": "Michigan",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MN",
+      "country": "US",
+      "name": "Minnesota",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MS",
+      "country": "US",
+      "name": "Mississippi",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MO",
+      "country": "US",
+      "name": "Missouri",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-MT",
+      "country": "US",
+      "name": "Montana",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NE",
+      "country": "US",
+      "name": "Nebraska",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NV",
+      "country": "US",
+      "name": "Nevada",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NH",
+      "country": "US",
+      "name": "New Hampshire",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NJ",
+      "country": "US",
+      "name": "New Jersey",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NM",
+      "country": "US",
+      "name": "New Mexico",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NY",
+      "country": "US",
+      "name": "New York",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-NC",
+      "country": "US",
+      "name": "North Carolina",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-ND",
+      "country": "US",
+      "name": "North Dakota",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-OH",
+      "country": "US",
+      "name": "Ohio",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-OK",
+      "country": "US",
+      "name": "Oklahoma",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-OR",
+      "country": "US",
+      "name": "Oregon",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-PA",
+      "country": "US",
+      "name": "Pennsylvania",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-RI",
+      "country": "US",
+      "name": "Rhode Island",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-SC",
+      "country": "US",
+      "name": "South Carolina",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-SD",
+      "country": "US",
+      "name": "South Dakota",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-TN",
+      "country": "US",
+      "name": "Tennessee",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-TX",
+      "country": "US",
+      "name": "Texas",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-UT",
+      "country": "US",
+      "name": "Utah",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-VT",
+      "country": "US",
+      "name": "Vermont",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-VA",
+      "country": "US",
+      "name": "Virginia",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-WA",
+      "country": "US",
+      "name": "Washington",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-WV",
+      "country": "US",
+      "name": "West Virginia",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-WI",
+      "country": "US",
+      "name": "Wisconsin",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:US-WY",
+      "country": "US",
+      "name": "Wyoming",
+      "parent": "country:US"
+    },
+    {
+      "id": "region:FR-ARA",
+      "country": "FR",
+      "name": "Auvergne-Rhône-Alpes",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-BFC",
+      "country": "FR",
+      "name": "Bourgogne-Franche-Comté",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-BRE",
+      "country": "FR",
+      "name": "Brittany",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-CVL",
+      "country": "FR",
+      "name": "Centre-Val de Loire",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-COR",
+      "country": "FR",
+      "name": "Corsica",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-GES",
+      "country": "FR",
+      "name": "Grand Est",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-HDF",
+      "country": "FR",
+      "name": "Hauts-de-France",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-IDF",
+      "country": "FR",
+      "name": "Île-de-France",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-NOR",
+      "country": "FR",
+      "name": "Normandy",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-NAQ",
+      "country": "FR",
+      "name": "Nouvelle-Aquitaine",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-OCC",
+      "country": "FR",
+      "name": "Occitanie",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-PDL",
+      "country": "FR",
+      "name": "Pays de la Loire",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-PAC",
+      "country": "FR",
+      "name": "Provence-Alpes-Côte d’Azur",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-971",
+      "country": "FR",
+      "name": "Guadeloupe",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-972",
+      "country": "FR",
+      "name": "Martinique",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-973",
+      "country": "FR",
+      "name": "French Guiana",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-974",
+      "country": "FR",
+      "name": "Réunion",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:FR-976",
+      "country": "FR",
+      "name": "Mayotte",
+      "parent": "country:FR"
+    },
+    {
+      "id": "region:ES-AN",
+      "country": "ES",
+      "name": "Andalusia",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-AR",
+      "country": "ES",
+      "name": "Aragon",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-AS",
+      "country": "ES",
+      "name": "Asturias",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-IB",
+      "country": "ES",
+      "name": "Balearic Islands",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-CN",
+      "country": "ES",
+      "name": "Canary Islands",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-CB",
+      "country": "ES",
+      "name": "Cantabria",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-CM",
+      "country": "ES",
+      "name": "Castilla-La Mancha",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-CL",
+      "country": "ES",
+      "name": "Castile and León",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-CT",
+      "country": "ES",
+      "name": "Catalonia",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-EX",
+      "country": "ES",
+      "name": "Extremadura",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-GA",
+      "country": "ES",
+      "name": "Galicia",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-RI",
+      "country": "ES",
+      "name": "La Rioja",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-MD",
+      "country": "ES",
+      "name": "Madrid",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-MC",
+      "country": "ES",
+      "name": "Murcia",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-NC",
+      "country": "ES",
+      "name": "Navarre",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-PV",
+      "country": "ES",
+      "name": "Basque Country",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-VC",
+      "country": "ES",
+      "name": "Valencian Community",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-CE",
+      "country": "ES",
+      "name": "Ceuta",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:ES-ML",
+      "country": "ES",
+      "name": "Melilla",
+      "parent": "country:ES"
+    },
+    {
+      "id": "region:JP-01",
+      "country": "JP",
+      "name": "Hokkaido",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-02",
+      "country": "JP",
+      "name": "Aomori",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-03",
+      "country": "JP",
+      "name": "Iwate",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-04",
+      "country": "JP",
+      "name": "Miyagi",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-05",
+      "country": "JP",
+      "name": "Akita",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-06",
+      "country": "JP",
+      "name": "Yamagata",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-07",
+      "country": "JP",
+      "name": "Fukushima",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-08",
+      "country": "JP",
+      "name": "Ibaraki",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-09",
+      "country": "JP",
+      "name": "Tochigi",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-10",
+      "country": "JP",
+      "name": "Gunma",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-11",
+      "country": "JP",
+      "name": "Saitama",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-12",
+      "country": "JP",
+      "name": "Chiba",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-13",
+      "country": "JP",
+      "name": "Tokyo",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-14",
+      "country": "JP",
+      "name": "Kanagawa",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-15",
+      "country": "JP",
+      "name": "Niigata",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-16",
+      "country": "JP",
+      "name": "Toyama",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-17",
+      "country": "JP",
+      "name": "Ishikawa",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-18",
+      "country": "JP",
+      "name": "Fukui",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-19",
+      "country": "JP",
+      "name": "Yamanashi",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-20",
+      "country": "JP",
+      "name": "Nagano",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-21",
+      "country": "JP",
+      "name": "Gifu",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-22",
+      "country": "JP",
+      "name": "Shizuoka",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-23",
+      "country": "JP",
+      "name": "Aichi",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-24",
+      "country": "JP",
+      "name": "Mie",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-25",
+      "country": "JP",
+      "name": "Shiga",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-26",
+      "country": "JP",
+      "name": "Kyoto",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-27",
+      "country": "JP",
+      "name": "Osaka",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-28",
+      "country": "JP",
+      "name": "Hyogo",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-29",
+      "country": "JP",
+      "name": "Nara",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-30",
+      "country": "JP",
+      "name": "Wakayama",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-31",
+      "country": "JP",
+      "name": "Tottori",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-32",
+      "country": "JP",
+      "name": "Shimane",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-33",
+      "country": "JP",
+      "name": "Okayama",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-34",
+      "country": "JP",
+      "name": "Hiroshima",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-35",
+      "country": "JP",
+      "name": "Yamaguchi",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-36",
+      "country": "JP",
+      "name": "Tokushima",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-37",
+      "country": "JP",
+      "name": "Kagawa",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-38",
+      "country": "JP",
+      "name": "Ehime",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-39",
+      "country": "JP",
+      "name": "Kochi",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-40",
+      "country": "JP",
+      "name": "Fukuoka",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-41",
+      "country": "JP",
+      "name": "Saga",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-42",
+      "country": "JP",
+      "name": "Nagasaki",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-43",
+      "country": "JP",
+      "name": "Kumamoto",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-44",
+      "country": "JP",
+      "name": "Oita",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-45",
+      "country": "JP",
+      "name": "Miyazaki",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-46",
+      "country": "JP",
+      "name": "Kagoshima",
+      "parent": "country:JP"
+    },
+    {
+      "id": "region:JP-47",
+      "country": "JP",
+      "name": "Okinawa",
+      "parent": "country:JP"
+    }
+  ],
+  "cities": [
+    {
+      "id": "city:AR:buenos-aires",
+      "country": "AR",
+      "name": "Buenos Aires",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:cordoba",
+      "country": "AR",
+      "name": "Córdoba",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:rosario",
+      "country": "AR",
+      "name": "Rosario",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:mendoza",
+      "country": "AR",
+      "name": "Mendoza",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:la-plata",
+      "country": "AR",
+      "name": "La Plata",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:mar-del-plata",
+      "country": "AR",
+      "name": "Mar del Plata",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:salta",
+      "country": "AR",
+      "name": "Salta",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:san-miguel-de-tucuman",
+      "country": "AR",
+      "name": "San Miguel de Tucumán",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:bariloche",
+      "country": "AR",
+      "name": "Bariloche",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AR:ushuaia",
+      "country": "AR",
+      "name": "Ushuaia",
+      "parent": "country:AR",
+      "region": null
+    },
+    {
+      "id": "city:AU:sydney",
+      "country": "AU",
+      "name": "Sydney",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:melbourne",
+      "country": "AU",
+      "name": "Melbourne",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:brisbane",
+      "country": "AU",
+      "name": "Brisbane",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:perth",
+      "country": "AU",
+      "name": "Perth",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:adelaide",
+      "country": "AU",
+      "name": "Adelaide",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:canberra",
+      "country": "AU",
+      "name": "Canberra",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:hobart",
+      "country": "AU",
+      "name": "Hobart",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:darwin",
+      "country": "AU",
+      "name": "Darwin",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:gold-coast",
+      "country": "AU",
+      "name": "Gold Coast",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:AU:cairns",
+      "country": "AU",
+      "name": "Cairns",
+      "parent": "country:AU",
+      "region": null
+    },
+    {
+      "id": "city:BR:sao-paulo",
+      "country": "BR",
+      "name": "São Paulo",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:rio-de-janeiro",
+      "country": "BR",
+      "name": "Rio de Janeiro",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:brasilia",
+      "country": "BR",
+      "name": "Brasília",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:salvador",
+      "country": "BR",
+      "name": "Salvador",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:fortaleza",
+      "country": "BR",
+      "name": "Fortaleza",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:belo-horizonte",
+      "country": "BR",
+      "name": "Belo Horizonte",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:manaus",
+      "country": "BR",
+      "name": "Manaus",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:curitiba",
+      "country": "BR",
+      "name": "Curitiba",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:recife",
+      "country": "BR",
+      "name": "Recife",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:BR:porto-alegre",
+      "country": "BR",
+      "name": "Porto Alegre",
+      "parent": "country:BR",
+      "region": null
+    },
+    {
+      "id": "city:CA:toronto",
+      "country": "CA",
+      "name": "Toronto",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:montreal",
+      "country": "CA",
+      "name": "Montreal",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:vancouver",
+      "country": "CA",
+      "name": "Vancouver",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:ottawa",
+      "country": "CA",
+      "name": "Ottawa",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:calgary",
+      "country": "CA",
+      "name": "Calgary",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:edmonton",
+      "country": "CA",
+      "name": "Edmonton",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:quebec-city",
+      "country": "CA",
+      "name": "Quebec City",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:winnipeg",
+      "country": "CA",
+      "name": "Winnipeg",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:halifax",
+      "country": "CA",
+      "name": "Halifax",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CA:victoria",
+      "country": "CA",
+      "name": "Victoria",
+      "parent": "country:CA",
+      "region": null
+    },
+    {
+      "id": "city:CN:beijing",
+      "country": "CN",
+      "name": "Beijing",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:shanghai",
+      "country": "CN",
+      "name": "Shanghai",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:guangzhou",
+      "country": "CN",
+      "name": "Guangzhou",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:shenzhen",
+      "country": "CN",
+      "name": "Shenzhen",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:chengdu",
+      "country": "CN",
+      "name": "Chengdu",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:chongqing",
+      "country": "CN",
+      "name": "Chongqing",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:xi-an",
+      "country": "CN",
+      "name": "Xi'an",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:hangzhou",
+      "country": "CN",
+      "name": "Hangzhou",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:nanjing",
+      "country": "CN",
+      "name": "Nanjing",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:CN:wuhan",
+      "country": "CN",
+      "name": "Wuhan",
+      "parent": "country:CN",
+      "region": null
+    },
+    {
+      "id": "city:FR:paris",
+      "country": "FR",
+      "name": "Paris",
+      "parent": "region:FR-IDF",
+      "region": "region:FR-IDF"
+    },
+    {
+      "id": "city:FR:lyon",
+      "country": "FR",
+      "name": "Lyon",
+      "parent": "region:FR-ARA",
+      "region": "region:FR-ARA"
+    },
+    {
+      "id": "city:FR:marseille",
+      "country": "FR",
+      "name": "Marseille",
+      "parent": "region:FR-PAC",
+      "region": "region:FR-PAC"
+    },
+    {
+      "id": "city:FR:nice",
+      "country": "FR",
+      "name": "Nice",
+      "parent": "region:FR-PAC",
+      "region": "region:FR-PAC"
+    },
+    {
+      "id": "city:FR:bordeaux",
+      "country": "FR",
+      "name": "Bordeaux",
+      "parent": "region:FR-NAQ",
+      "region": "region:FR-NAQ"
+    },
+    {
+      "id": "city:FR:toulouse",
+      "country": "FR",
+      "name": "Toulouse",
+      "parent": "region:FR-OCC",
+      "region": "region:FR-OCC"
+    },
+    {
+      "id": "city:FR:strasbourg",
+      "country": "FR",
+      "name": "Strasbourg",
+      "parent": "region:FR-GES",
+      "region": "region:FR-GES"
+    },
+    {
+      "id": "city:FR:lille",
+      "country": "FR",
+      "name": "Lille",
+      "parent": "region:FR-HDF",
+      "region": "region:FR-HDF"
+    },
+    {
+      "id": "city:FR:nantes",
+      "country": "FR",
+      "name": "Nantes",
+      "parent": "region:FR-PDL",
+      "region": "region:FR-PDL"
+    },
+    {
+      "id": "city:FR:montpellier",
+      "country": "FR",
+      "name": "Montpellier",
+      "parent": "region:FR-OCC",
+      "region": "region:FR-OCC"
+    },
+    {
+      "id": "city:DE:berlin",
+      "country": "DE",
+      "name": "Berlin",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:hamburg",
+      "country": "DE",
+      "name": "Hamburg",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:munich",
+      "country": "DE",
+      "name": "Munich",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:cologne",
+      "country": "DE",
+      "name": "Cologne",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:frankfurt",
+      "country": "DE",
+      "name": "Frankfurt",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:stuttgart",
+      "country": "DE",
+      "name": "Stuttgart",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:dusseldorf",
+      "country": "DE",
+      "name": "Düsseldorf",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:leipzig",
+      "country": "DE",
+      "name": "Leipzig",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:dresden",
+      "country": "DE",
+      "name": "Dresden",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:DE:nuremberg",
+      "country": "DE",
+      "name": "Nuremberg",
+      "parent": "country:DE",
+      "region": null
+    },
+    {
+      "id": "city:IN:delhi",
+      "country": "IN",
+      "name": "Delhi",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:mumbai",
+      "country": "IN",
+      "name": "Mumbai",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:kolkata",
+      "country": "IN",
+      "name": "Kolkata",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:chennai",
+      "country": "IN",
+      "name": "Chennai",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:bengaluru",
+      "country": "IN",
+      "name": "Bengaluru",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:hyderabad",
+      "country": "IN",
+      "name": "Hyderabad",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:ahmedabad",
+      "country": "IN",
+      "name": "Ahmedabad",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:jaipur",
+      "country": "IN",
+      "name": "Jaipur",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:agra",
+      "country": "IN",
+      "name": "Agra",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:IN:varanasi",
+      "country": "IN",
+      "name": "Varanasi",
+      "parent": "country:IN",
+      "region": null
+    },
+    {
+      "id": "city:ID:jakarta",
+      "country": "ID",
+      "name": "Jakarta",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:surabaya",
+      "country": "ID",
+      "name": "Surabaya",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:bandung",
+      "country": "ID",
+      "name": "Bandung",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:medan",
+      "country": "ID",
+      "name": "Medan",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:semarang",
+      "country": "ID",
+      "name": "Semarang",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:yogyakarta",
+      "country": "ID",
+      "name": "Yogyakarta",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:denpasar",
+      "country": "ID",
+      "name": "Denpasar",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:makassar",
+      "country": "ID",
+      "name": "Makassar",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:palembang",
+      "country": "ID",
+      "name": "Palembang",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:ID:malang",
+      "country": "ID",
+      "name": "Malang",
+      "parent": "country:ID",
+      "region": null
+    },
+    {
+      "id": "city:IT:rome",
+      "country": "IT",
+      "name": "Rome",
+      "parent": "region:IT-62",
+      "region": "region:IT-62"
+    },
+    {
+      "id": "city:IT:milan",
+      "country": "IT",
+      "name": "Milan",
+      "parent": "region:IT-25",
+      "region": "region:IT-25"
+    },
+    {
+      "id": "city:IT:naples",
+      "country": "IT",
+      "name": "Naples",
+      "parent": "region:IT-72",
+      "region": "region:IT-72"
+    },
+    {
+      "id": "city:IT:turin",
+      "country": "IT",
+      "name": "Turin",
+      "parent": "region:IT-21",
+      "region": "region:IT-21"
+    },
+    {
+      "id": "city:IT:florence",
+      "country": "IT",
+      "name": "Florence",
+      "parent": "region:IT-52",
+      "region": "region:IT-52"
+    },
+    {
+      "id": "city:IT:venice",
+      "country": "IT",
+      "name": "Venice",
+      "parent": "region:IT-34",
+      "region": "region:IT-34"
+    },
+    {
+      "id": "city:IT:bologna",
+      "country": "IT",
+      "name": "Bologna",
+      "parent": "region:IT-45",
+      "region": "region:IT-45"
+    },
+    {
+      "id": "city:IT:palermo",
+      "country": "IT",
+      "name": "Palermo",
+      "parent": "region:IT-82",
+      "region": "region:IT-82"
+    },
+    {
+      "id": "city:IT:genoa",
+      "country": "IT",
+      "name": "Genoa",
+      "parent": "region:IT-42",
+      "region": "region:IT-42"
+    },
+    {
+      "id": "city:IT:bari",
+      "country": "IT",
+      "name": "Bari",
+      "parent": "region:IT-75",
+      "region": "region:IT-75"
+    },
+    {
+      "id": "city:JP:tokyo",
+      "country": "JP",
+      "name": "Tokyo",
+      "parent": "region:JP-13",
+      "region": "region:JP-13"
+    },
+    {
+      "id": "city:JP:yokohama",
+      "country": "JP",
+      "name": "Yokohama",
+      "parent": "region:JP-14",
+      "region": "region:JP-14"
+    },
+    {
+      "id": "city:JP:osaka",
+      "country": "JP",
+      "name": "Osaka",
+      "parent": "region:JP-27",
+      "region": "region:JP-27"
+    },
+    {
+      "id": "city:JP:kyoto",
+      "country": "JP",
+      "name": "Kyoto",
+      "parent": "region:JP-26",
+      "region": "region:JP-26"
+    },
+    {
+      "id": "city:JP:nagoya",
+      "country": "JP",
+      "name": "Nagoya",
+      "parent": "region:JP-23",
+      "region": "region:JP-23"
+    },
+    {
+      "id": "city:JP:sapporo",
+      "country": "JP",
+      "name": "Sapporo",
+      "parent": "region:JP-01",
+      "region": "region:JP-01"
+    },
+    {
+      "id": "city:JP:fukuoka",
+      "country": "JP",
+      "name": "Fukuoka",
+      "parent": "region:JP-40",
+      "region": "region:JP-40"
+    },
+    {
+      "id": "city:JP:kobe",
+      "country": "JP",
+      "name": "Kobe",
+      "parent": "region:JP-28",
+      "region": "region:JP-28"
+    },
+    {
+      "id": "city:JP:hiroshima",
+      "country": "JP",
+      "name": "Hiroshima",
+      "parent": "region:JP-34",
+      "region": "region:JP-34"
+    },
+    {
+      "id": "city:JP:sendai",
+      "country": "JP",
+      "name": "Sendai",
+      "parent": "region:JP-04",
+      "region": "region:JP-04"
+    },
+    {
+      "id": "city:KR:seoul",
+      "country": "KR",
+      "name": "Seoul",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:busan",
+      "country": "KR",
+      "name": "Busan",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:incheon",
+      "country": "KR",
+      "name": "Incheon",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:daegu",
+      "country": "KR",
+      "name": "Daegu",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:daejeon",
+      "country": "KR",
+      "name": "Daejeon",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:gwangju",
+      "country": "KR",
+      "name": "Gwangju",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:suwon",
+      "country": "KR",
+      "name": "Suwon",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:ulsan",
+      "country": "KR",
+      "name": "Ulsan",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:jeju-city",
+      "country": "KR",
+      "name": "Jeju City",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:KR:gyeongju",
+      "country": "KR",
+      "name": "Gyeongju",
+      "parent": "country:KR",
+      "region": null
+    },
+    {
+      "id": "city:MX:mexico-city",
+      "country": "MX",
+      "name": "Mexico City",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:guadalajara",
+      "country": "MX",
+      "name": "Guadalajara",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:monterrey",
+      "country": "MX",
+      "name": "Monterrey",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:puebla",
+      "country": "MX",
+      "name": "Puebla",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:tijuana",
+      "country": "MX",
+      "name": "Tijuana",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:merida",
+      "country": "MX",
+      "name": "Mérida",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:cancun",
+      "country": "MX",
+      "name": "Cancún",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:oaxaca",
+      "country": "MX",
+      "name": "Oaxaca",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:leon",
+      "country": "MX",
+      "name": "León",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:MX:queretaro",
+      "country": "MX",
+      "name": "Querétaro",
+      "parent": "country:MX",
+      "region": null
+    },
+    {
+      "id": "city:RU:moscow",
+      "country": "RU",
+      "name": "Moscow",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:saint-petersburg",
+      "country": "RU",
+      "name": "Saint Petersburg",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:kazan",
+      "country": "RU",
+      "name": "Kazan",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:novosibirsk",
+      "country": "RU",
+      "name": "Novosibirsk",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:yekaterinburg",
+      "country": "RU",
+      "name": "Yekaterinburg",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:nizhny-novgorod",
+      "country": "RU",
+      "name": "Nizhny Novgorod",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:samara",
+      "country": "RU",
+      "name": "Samara",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:sochi",
+      "country": "RU",
+      "name": "Sochi",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:vladivostok",
+      "country": "RU",
+      "name": "Vladivostok",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:RU:irkutsk",
+      "country": "RU",
+      "name": "Irkutsk",
+      "parent": "country:RU",
+      "region": null
+    },
+    {
+      "id": "city:SA:riyadh",
+      "country": "SA",
+      "name": "Riyadh",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:jeddah",
+      "country": "SA",
+      "name": "Jeddah",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:mecca",
+      "country": "SA",
+      "name": "Mecca",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:medina",
+      "country": "SA",
+      "name": "Medina",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:dammam",
+      "country": "SA",
+      "name": "Dammam",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:taif",
+      "country": "SA",
+      "name": "Taif",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:abha",
+      "country": "SA",
+      "name": "Abha",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:tabuk",
+      "country": "SA",
+      "name": "Tabuk",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:al-khobar",
+      "country": "SA",
+      "name": "Al Khobar",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:SA:buraydah",
+      "country": "SA",
+      "name": "Buraydah",
+      "parent": "country:SA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:johannesburg",
+      "country": "ZA",
+      "name": "Johannesburg",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:cape-town",
+      "country": "ZA",
+      "name": "Cape Town",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:durban",
+      "country": "ZA",
+      "name": "Durban",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:pretoria",
+      "country": "ZA",
+      "name": "Pretoria",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:bloemfontein",
+      "country": "ZA",
+      "name": "Bloemfontein",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:gqeberha",
+      "country": "ZA",
+      "name": "Gqeberha",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:east-london",
+      "country": "ZA",
+      "name": "East London",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:polokwane",
+      "country": "ZA",
+      "name": "Polokwane",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:mbombela",
+      "country": "ZA",
+      "name": "Mbombela",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:ZA:kimberley",
+      "country": "ZA",
+      "name": "Kimberley",
+      "parent": "country:ZA",
+      "region": null
+    },
+    {
+      "id": "city:TR:istanbul",
+      "country": "TR",
+      "name": "Istanbul",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:ankara",
+      "country": "TR",
+      "name": "Ankara",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:izmir",
+      "country": "TR",
+      "name": "Izmir",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:antalya",
+      "country": "TR",
+      "name": "Antalya",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:bursa",
+      "country": "TR",
+      "name": "Bursa",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:konya",
+      "country": "TR",
+      "name": "Konya",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:adana",
+      "country": "TR",
+      "name": "Adana",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:gaziantep",
+      "country": "TR",
+      "name": "Gaziantep",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:trabzon",
+      "country": "TR",
+      "name": "Trabzon",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:TR:kayseri",
+      "country": "TR",
+      "name": "Kayseri",
+      "parent": "country:TR",
+      "region": null
+    },
+    {
+      "id": "city:GB:london",
+      "country": "GB",
+      "name": "London",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:birmingham",
+      "country": "GB",
+      "name": "Birmingham",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:manchester",
+      "country": "GB",
+      "name": "Manchester",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:liverpool",
+      "country": "GB",
+      "name": "Liverpool",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:edinburgh",
+      "country": "GB",
+      "name": "Edinburgh",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:glasgow",
+      "country": "GB",
+      "name": "Glasgow",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:cardiff",
+      "country": "GB",
+      "name": "Cardiff",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:belfast",
+      "country": "GB",
+      "name": "Belfast",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:bristol",
+      "country": "GB",
+      "name": "Bristol",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:GB:newcastle-upon-tyne",
+      "country": "GB",
+      "name": "Newcastle upon Tyne",
+      "parent": "country:GB",
+      "region": null
+    },
+    {
+      "id": "city:US:new-york-city",
+      "country": "US",
+      "name": "New York City",
+      "parent": "region:US-NY",
+      "region": "region:US-NY"
+    },
+    {
+      "id": "city:US:los-angeles",
+      "country": "US",
+      "name": "Los Angeles",
+      "parent": "region:US-CA",
+      "region": "region:US-CA"
+    },
+    {
+      "id": "city:US:chicago",
+      "country": "US",
+      "name": "Chicago",
+      "parent": "region:US-IL",
+      "region": "region:US-IL"
+    },
+    {
+      "id": "city:US:houston",
+      "country": "US",
+      "name": "Houston",
+      "parent": "region:US-TX",
+      "region": "region:US-TX"
+    },
+    {
+      "id": "city:US:miami",
+      "country": "US",
+      "name": "Miami",
+      "parent": "region:US-FL",
+      "region": "region:US-FL"
+    },
+    {
+      "id": "city:US:san-francisco",
+      "country": "US",
+      "name": "San Francisco",
+      "parent": "region:US-CA",
+      "region": "region:US-CA"
+    },
+    {
+      "id": "city:US:boston",
+      "country": "US",
+      "name": "Boston",
+      "parent": "region:US-MA",
+      "region": "region:US-MA"
+    },
+    {
+      "id": "city:US:washington-dc",
+      "country": "US",
+      "name": "Washington DC",
+      "parent": "region:US-DC",
+      "region": "region:US-DC"
+    },
+    {
+      "id": "city:US:seattle",
+      "country": "US",
+      "name": "Seattle",
+      "parent": "region:US-WA",
+      "region": "region:US-WA"
+    },
+    {
+      "id": "city:US:las-vegas",
+      "country": "US",
+      "name": "Las Vegas",
+      "parent": "region:US-NV",
+      "region": "region:US-NV"
+    },
+    {
+      "id": "city:ES:madrid",
+      "country": "ES",
+      "name": "Madrid",
+      "parent": "region:ES-MD",
+      "region": "region:ES-MD"
+    },
+    {
+      "id": "city:ES:barcelona",
+      "country": "ES",
+      "name": "Barcelona",
+      "parent": "region:ES-CT",
+      "region": "region:ES-CT"
+    },
+    {
+      "id": "city:ES:valencia",
+      "country": "ES",
+      "name": "Valencia",
+      "parent": "region:ES-VC",
+      "region": "region:ES-VC"
+    },
+    {
+      "id": "city:ES:seville",
+      "country": "ES",
+      "name": "Seville",
+      "parent": "region:ES-AN",
+      "region": "region:ES-AN"
+    },
+    {
+      "id": "city:ES:bilbao",
+      "country": "ES",
+      "name": "Bilbao",
+      "parent": "region:ES-PV",
+      "region": "region:ES-PV"
+    },
+    {
+      "id": "city:ES:malaga",
+      "country": "ES",
+      "name": "Málaga",
+      "parent": "region:ES-AN",
+      "region": "region:ES-AN"
+    },
+    {
+      "id": "city:ES:granada",
+      "country": "ES",
+      "name": "Granada",
+      "parent": "region:ES-AN",
+      "region": "region:ES-AN"
+    },
+    {
+      "id": "city:ES:zaragoza",
+      "country": "ES",
+      "name": "Zaragoza",
+      "parent": "region:ES-AR",
+      "region": "region:ES-AR"
+    },
+    {
+      "id": "city:ES:alicante",
+      "country": "ES",
+      "name": "Alicante",
+      "parent": "region:ES-VC",
+      "region": "region:ES-VC"
+    },
+    {
+      "id": "city:ES:palma",
+      "country": "ES",
+      "name": "Palma",
+      "parent": "region:ES-IB",
+      "region": "region:ES-IB"
+    }
+  ]
+}
