@@ -1157,7 +1157,7 @@ function trip(){return `<div class="tc-topline" data-opt-key="trip-topline">${bt
    No writes, reads, timers, auth, persistence or network calls are introduced. */
 function createTargetedRenderer(root){
  const defaults=new WeakMap();
- const stats={calls:0,fullRenders:0,targetedRenders:0,unchangedRenders:0,fallbackRenders:0,eligibleCalls:0,eligibleFullRenders:0,eligibleTargetedRenders:0,eligibleUnchangedRenders:0,inserted:0,removed:0,moved:0,attributes:0,text:0,reasons:{},samples:[]};
+ const stats={calls:0,fullRenders:0,targetedRenders:0,unchangedRenders:0,fallbackRenders:0,eligibleCalls:0,eligibleFullRenders:0,eligibleTargetedRenders:0,eligibleUnchangedRenders:0,skippedSyncChecks:0,inserted:0,removed:0,moved:0,attributes:0,text:0,reasons:{},samples:[]};
  let previousView=null,previousHTML=null;
  const element=n=>n.nodeType===1;
  const special=n=>element(n)&&['details','input','select','textarea'].includes(n.localName);
@@ -1178,7 +1178,7 @@ function createTargetedRenderer(root){
   for(const attr of b.attributes){if(keepOpen&&attr.name==='open')continue;if(a.getAttributeNS(attr.namespaceURI,attr.localName)!==attr.value){a.setAttributeNS(attr.namespaceURI,attr.name,attr.value);stats.attributes++}}
   reconcile(a,b);
   if(tag==='details'&&keepOpen&&a.open!==oldOpen)a.open=oldOpen;
-  if(tag==='input'){if(a.type!=='file'){const v=keepValue?oldValue:(next.value??'');if(a.value!==v)a.value=v}const c=keepChecked?oldChecked:next.checked;if(a.checked!==c)a.checked=c}
+  if(tag==='input'){if(a.type!=='file'){const v=keepValue?oldValue:b.value;if(a.value!==v)a.value=v}const c=keepChecked?oldChecked:next.checked;if(a.checked!==c)a.checked=c}
   if(tag==='textarea'){const v=keepValue?oldValue:next.value;if(a.value!==v)a.value=v}
   if(tag==='select'){const v=keepValue&&[...a.options].some(o=>o.value===oldValue)?oldValue:next.value;if(a.value!==v)a.value=v}
   if(next)defaults.set(a,next);
@@ -1216,12 +1216,12 @@ function createTargetedRenderer(root){
  }
  function snapshot(){const samples=stats.samples.slice(),p95=(a)=>a.length?Number(a.sort((x,y)=>x-y)[Math.ceil(.95*a.length)-1].toFixed(2)):null;return {...stats,reasons:JSON.parse(JSON.stringify(stats.reasons)),samples:samples.map(x=>({...x})),p95TargetedMs:p95(samples.filter(x=>x.mode==='targeted').map(x=>x.domMs+x.templateMs)),p95FullMs:p95(samples.filter(x=>x.mode==='full').map(x=>x.domMs+x.templateMs))}}
  function reset(){for(const k of Object.keys(stats))if(typeof stats[k]==='number')stats[k]=0;stats.reasons={};stats.samples=[]}
- return {render,snapshot,reset};
+ return {render,snapshot,reset,noteSkippedSync:()=>{stats.skippedSyncChecks++}};
 }
 /* END OPT-02 renderer */
 const opt02Renderer=createTargetedRenderer(root);
 Object.defineProperty(window,'travelRenderDiagnostics',{value:Object.freeze({snapshot:()=>opt02Renderer.snapshot(),reset:()=>opt02Renderer.reset(),build:APP_BUILD}),configurable:false});
-function render(reason='ui'){const began=performance.now();setHeader();const view=JSON.stringify([epoch,session?.user?.id||null,!!vault,lang,current?.id||null,current?tab:lifetimeOpen?'lifetime':'home']);const markup=current?trip():home();const mode=opt02Renderer.render(view,markup,reason,performance.now()-began);if(mode!=='unchanged'){const login=document.getElementById('loginForm');if(login)login.onsubmit=signIn;const unlock=document.getElementById('pinForm');if(unlock)unlock.onsubmit=unlockPin;const cat=document.getElementById('categoryFilter');if(cat)cat.onchange=()=>{filter=cat.value;render()};if(tab==='sandbox'&&current)bindSandbox();if(current)bindAdvanced();if(current&&tab==='days'){const q=document.getElementById('tcDaySearch');if(q)q.oninput=()=>{daySearch=q.value;const v=adDays(current,records).filter(d=>{const a=uiDayInfo(d);return [d,a.title,a.location,...a.rows.map(r=>r.title)].join(' ').toLowerCase().includes(daySearch.toLowerCase())});render('filter')}}if(lifetimeOpen&&!current&&session)bindLifetime()}if(session)startRealtime();else stopRealtime()}
+function render(reason='ui'){const began=performance.now();setHeader();const view=JSON.stringify([epoch,session?.user?.id||null,!!vault,lang,current?.id||null,current?tab:lifetimeOpen?'lifetime':'home']);const markup=current?trip():home();const mode=opt02Renderer.render(view,markup,reason,performance.now()-began);if(mode!=='unchanged'){const login=document.getElementById('loginForm');if(login)login.onsubmit=signIn;const unlock=document.getElementById('pinForm');if(unlock)unlock.onsubmit=unlockPin;const cat=document.getElementById('categoryFilter');if(cat)cat.onchange=()=>{filter=cat.value;render()};if(tab==='sandbox'&&current)bindSandbox();if(current)bindAdvanced();if(current&&tab==='days'){const q=document.getElementById('tcDaySearch');if(q)q.oninput=()=>{daySearch=q.value;render('filter')}}if(lifetimeOpen&&!current&&session)bindLifetime()}if(session)startRealtime();else stopRealtime()}
 function showError(e){const node=document.getElementById('pageError');if(node)node.textContent=e?.message||String(e);else console.warn(e?.message||e)}
 async function signIn(e){e.preventDefault();if(busy)return;busy=true;const f=e.currentTarget,submit=f.querySelector('button'),v=new FormData(f);submit.disabled=true;const err=f.querySelector('#loginError');err.textContent=t('Loading…');try{const s=await request('/auth/v1/token?grant_type=password',{method:'POST',body:{email:String(v.get('email')).trim(),password:String(v.get('password'))}},false);await authSet(s);epoch++;await loadTrips();render()}catch(x){err.textContent=x.message;if(session){render();showError(x)}}finally{busy=false;submit.disabled=false}}
 async function loadTrips(){if(!navigator.onLine){netLost=true;if(!vaultCryptoKey)throw Error(t('Offline editing requires a PIN.'));trips=localState.trips;invitations=[];lifetimeStats=null;return}try{const [ts,ins]=await Promise.all([api('travel_v4_trips','?select=*&order=updated_at.desc'),share('inbox')]);trips=ts;invitations=ins;if(vaultCryptoKey){localState.trips=ts;for(const id of Object.keys(localState.snapshots))if(!ts.some(x=>x.id===id)){delete localState.snapshots[id];for(const q of localState.queue.filter(q=>q.trip===id))q.status='rejected'}await saveCacheQuiet()}if(lifetimeOpen)await loadLifetimeStats()}catch(e){if(isNetworkError(e)&&vaultCryptoKey){trips=localState.trips;invitations=[];lifetimeStats=null;return}throw e}}
@@ -1305,7 +1305,7 @@ async function refresh(forceFull=true){
   if(navigator.onLine&&pending)await syncQueue();
   const full=forceFull||Date.now()-syncFullAt>=syncInterval;
   if(navigator.onLine){try{signal=await readSyncSignal()}catch{signal=null}}
-  if(!full&&!pending&&signal!==null&&syncStamp?.view===view&&syncStamp.seq===signal&&!netLost)return;
+  if(!full&&!pending&&signal!==null&&syncStamp?.view===view&&syncStamp.seq===signal&&!netLost){opt02Renderer.noteSkippedSync();return;}
   if(selected)await loadTrip(selected,full);else await loadTrips();
   if(mark===epoch){
    if(signal!==null&&!netLost&&navigator.onLine){syncStamp={view,seq:signal};if(full)syncFullAt=Date.now()}else syncStamp=null;
